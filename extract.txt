@@ -1,0 +1,9 @@
+import requests
+from bs4 import BeautifulSoup
+import json
+
+# Instructions for the agent:
+# 1. Access the GA6 page and fetch the chart data/endpoint.
+# 2. Extract the chart assignment ID and all 12 date revenue values.
+# 3. Format as a JSON object with 'assignment' and 'values'.
+# 4. Save to report.json and push to GitHub.
